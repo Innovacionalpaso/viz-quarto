@@ -1,0 +1,8 @@
+# python
+ambiente_virtual
+
+# Quarto
+_site/
+.quarto/
+/.quarto/
+*_files/
